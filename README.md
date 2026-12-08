@@ -372,6 +372,7 @@ This repository is maintained as part of my DSA preparation journey. Solutions m
 | [3227-vowels-game-in-a-string](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/3227-vowels-game-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/3838-weighted-word-mapping) |
 | [3856-trim-trailing-vowels](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/3856-trim-trailing-vowels) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -411,6 +412,7 @@ This repository is maintained as part of my DSA preparation journey. Solutions m
 | [2367-number-of-arithmetic-triplets](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/2396-strictly-palindromic-number) |
 | [2540-minimum-common-value](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/2540-minimum-common-value) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rakesh240307/dsa---leetcode-and-geeksforgeeks/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
